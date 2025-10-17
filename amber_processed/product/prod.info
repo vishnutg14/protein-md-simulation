@@ -1,0 +1,25 @@
+
+ NSTEP =   281200   TIME(PS) =     612.400  TEMP(K) =   299.83  PRESS =    94.1
+ Etot   =   -216960.1391  EKtot   =     41581.7547  EPtot      =   -258541.8938
+ BOND   =      1723.4908  ANGLE   =      4746.5637  DIHED      =      3097.9884
+ 1-4 NB =      2014.6317  1-4 EEL =     23724.9416  VDWAALS    =     29019.9059
+ EELEC  =   -323310.7178  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EKCMT  =     17651.3490  VIRIAL  =     16300.6019  VOLUME     =    664517.3392
+ CMAP   =       441.3019
+                                                    Density    =         1.0390
+ Ewald error estimate:   0.1247E-04
+ ------------------------------------------------------------------------------
+| Current Timing Info
+| -------------------
+| Total steps:    500000 | Completed:    281200 ( 56.2%) | Remaining:    218800
+|
+| Average timings for last     100 steps:
+|     Elapsed(s) =      65.32 Per Step(ms) =     653.15
+|         ns/day =       0.26   seconds/ns =  326576.82
+|
+| Average timings for all steps:
+|     Elapsed(s) =  176350.46 Per Step(ms) =     627.14
+|         ns/day =       0.28   seconds/ns =  313567.67
+|
+| Estimated time remaining:      38.1 hours.
+ ------------------------------------------------------------------------------
