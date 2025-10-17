@@ -1,14 +1,14 @@
 # Analysis of 4FL2 (SYK) protein
 
 ## Cleaning pdb
-1. Removed all HETATM, including water,r and named it 4fl2_clean.pdb
+1. Removed all HETATM, including water and named it 4fl2_clean.pdb
 ```
 pdb4amber -i 4fl2_clean.pdb -o 4fl2_processed.pdb --reduce --dry -a
 ```
 
 ## Generating Topology and Coordinate Files
 1. Generated topology and coordinate files using **tleap**
-2. Named it apo.prmtop and apo.inpcrd respectively and stored it in a new folder in 4fl2_trial/amber_processed/leap
+2. Named it apo.prmtop and apo.inpcrd, respectively and stored it in a new folder in 4fl2_trial/amber_processed/leap
 
 # Minimization
 ```
