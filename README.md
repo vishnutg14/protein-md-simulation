@@ -34,3 +34,5 @@ $AMBERHOME/bin/sander -O -i product/prod.in -o product/prod.out -p leap/apo.prmt
 created a new folder named product in `amber_processed/`
 
 Input files in `product` folder
+
+> Note: Removed trajectory files since they were taking over 2GB of space!
